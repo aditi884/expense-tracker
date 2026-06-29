@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+    background-image: url('https://i.pinimg.com/1200x/7a/f3/e6/7af3e672eaae7a2fa6cdd3b41d03f365.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  
+}
+
+
+h1{
+    text-align: center;
+    padding-top: 20px;
+ 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2{
+    text-align: center;
+    margin-top: 10px;
+  
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.bal{
+    text-align: center;
+    margin-top: 10px;
+   
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.i-e{
+   display: flex;
+    gap:50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: large;
+}
+.inc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: large;
+    background-color: rgb(117, 240, 111);
+    height: 60px;
+    width: 150px;
+    border: 5px solid green;
+    border-radius: 10px;
+}
+.exp{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: large;
+      height: 60px;
+    width: 150px;
+    background-color: rgb(228, 115, 115);
+    border: 5px solid rgb(232, 35, 35);
+    border-radius: 10px;
+}
+.add{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+     padding-top: 35px;
+    justify-content: center;
+    align-items: center;
+   position: relative;
+}
+.des{
+    width: 400px;
+    height: 50px;
+    padding-left:10px;   
+}
+.amt{
+      width: 400px;
+    height: 50px;
+    padding-left:10px;
+}
+.sel{
+      width: 400px;
+    height: 50px;
+    padding-left:10px;
+}
+.adt{
+      width: 400px;
+    height: 50px;
+    text-align: center;
+    background-color: rgb(13, 154, 255);
+   
+}
+.history{
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 35px;
+}
+.history p{
+    width:400px;
+    background:white;
+    padding:10px;
+    margin-top:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-radius:5px;
+    font-size:18px;
+}
+/* 
+.del{
+    background:red;
+    color:white;
+    border:none;
+    padding:5px 10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.del:hover{
+    background:darkred;
+} */
